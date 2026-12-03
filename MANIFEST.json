@@ -4,21 +4,21 @@
   {
    "file": "docker/README.md",
    "lines": 22,
-   "sha256": "6ffd88a90bdce7d218d3a6afb9e3b4518a4526025cf40ab894f71ba4ef51958d",
+   "sha256": "c806bfaaa3a2f9cc8a425c3aab5ee909c2c7e796c06b9077566170f47e5987e3",
    "rewritten": true,
    "kind": "module"
   },
   {
    "file": "docker/requirements-pinned.txt",
-   "lines": 53,
-   "sha256": "5c2d72deebdd9f2662a5e5b06692827fe30f41dea9fd16a7b3792867a4d0a97b",
+   "lines": 50,
+   "sha256": "f7de67df2c95ec5d8a2bf21a25eb15490c10f6dc38ce9d41dddedd6db2261fdf",
    "rewritten": false,
    "kind": "module"
   },
   {
    "file": "v5/ckpt/TEAM7_README.md",
    "lines": 143,
-   "sha256": "ace81d61fa6f1d4637c0269c096309e4e7b7a5e57fc7e4b5c7f021ca75bad483",
+   "sha256": "932019909f19667cfecc958975ba6e3f1a42cf4b4ffd050b9d0db918cb220652",
    "rewritten": true,
    "kind": "module"
   },
@@ -31,10 +31,24 @@
   },
   {
    "file": "README.md",
-   "lines": 54,
-   "sha256": "fa09f826d3b652ff5c8125a753b8a2f3a2d393104ce656e834827b947b6538f0",
+   "lines": 55,
+   "sha256": "427356be67da5bff6ad91cd494b16808288440af4c044621e523aa8746db192b",
    "rewritten": false,
    "kind": "readme"
+  },
+  {
+   "file": ".gitattributes",
+   "lines": 2,
+   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+   "rewritten": false,
+   "kind": "helper"
+  },
+  {
+   "file": "tests/release/test_release_docs.py",
+   "lines": 150,
+   "sha256": "805664237c25236511f136277c5af8a6c6a21f2bddef7e5a24316e1c651f829e",
+   "rewritten": false,
+   "kind": "test"
   }
  ],
  "missing": []

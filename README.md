@@ -19,7 +19,7 @@ This folder holds the part of the V5 training code that matches your lab work. N
 ## Files
 
 - `docker/README.md` (22 lines)
-- `docker/requirements-pinned.txt` (53 lines)
+- `docker/requirements-pinned.txt` (50 lines)
 - `v5/ckpt/TEAM7_README.md` (143 lines)
 
 Tests that need only these files: 1 (`tests/release/test_release_docs.py`, from the Team 11 review). The tests of these modules also import modules outside this folder.
@@ -46,6 +46,7 @@ Put this folder on the Python path and run a test from inside it:
 
     cd era-v5-review-team-11
     PYTHONPATH=. python -m pytest -q tests/gates/<test file>   # or: PYTHONPATH=. python tests/gates/<test file>
+    python tests/release/test_release_docs.py                  # the only test in this repository
 
 Most tests need torch (CPU is enough). GPU scripts under `tests/gpu/` need a CUDA GPU and triton 3.8. A test that imports a module outside this folder cannot run here; those are not included.
 If a file ran on our side but not on yours because of a placeholder path, tell us which line; do not guess a value.

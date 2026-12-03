@@ -46,12 +46,12 @@ def parse_pins(s):
 
 
 def local_version_problems(pins, options):
-    """A version such as 2.14.1+cu130 is not on PyPI, so the file must name the index that has it."""
+    """A version such as 2.14.1+cu130 is not on PyPI, so the file or its README must name the index that has it."""
     out = []
     for name, version in pins.items():
         local = version.partition("+")[2]
         if local and not any("index-url" in o and o.rstrip("/").endswith("/" + local) for o in options):
-            out.append(f"{name}=={version}: the file names no index for +{local}")
+            out.append(f"{name}=={version}: no index is named for +{local}")
     return out
 
 
@@ -76,6 +76,15 @@ def test_manifest_hashes():
     assert not bad, f"sha256 differs from MANIFEST.json: {bad}"
 
 
+def test_manifest_lists_every_file():
+    listed = {f["file"] for f in json.loads(text("MANIFEST.json"))["files"]} | {"MANIFEST.json"}
+    found = set()
+    for base, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in (".git", "__pycache__", ".pytest_cache")]
+        found |= {os.path.relpath(os.path.join(base, f), ROOT).replace(os.sep, "/") for f in files}
+    assert found - {".git"} == listed, f"not listed: {sorted(found - listed)}; missing: {sorted(listed - found)}"
+
+
 def test_manifest_lines():
     bad = [f["file"] for f in json.loads(text("MANIFEST.json"))["files"]
            if len(text(f["file"]).split("\n")) != f["lines"]]
@@ -95,6 +104,7 @@ def test_pins_are_exact():
 
 def test_local_versions_have_an_index():
     pins, options, _ = parse_pins(text(PINS))
+    options += re.findall(r"--(?:extra-)?index-url [^\s`]+", text("docker/README.md"))
     bad = local_version_problems(pins, options)
     assert not bad, bad
 

@@ -58,7 +58,7 @@ starts the test trainer from `support/simulation/trainer/` unless `V5_TRAIN_SCRI
 |---|---|---|
 | How do we save? | PyTorch DCP shards (or DeepSpeed ZeRO) + our manifest; the manifest is written **last**, then `latest.json` with a conditional write | a half-written save can never be picked; an old copy of the run can never move the pointer back |
 | How do we know a restore is right? | 4 proofs: state digest, **bit-equal** probe loss (same device class and dtype), next-batch hash, frozen hashes | catches last year's silent misload |
-| How often? | every 30 min (Young's formula, capped); emergency save on any warning | warnings lose ≈ 0 work, the rest ≤ one interval |
+| How often? | every 10 to 30 min (Young's formula, capped at 30); emergency save on any warning | warnings lose ≈ 0 work, the rest ≤ one interval |
 | Who schedules? | **Slurm**; the same `slurm.conf` in Docker | we test exactly what we run |
 | How does it restart? | exit **75** = Slurm requeues; **78** = hold for a person; 3 crashes in 30 min = hold | no human for normal faults, no money burnt in loops |
 | Who gets the GPUs? | main run first (preempts); teams by fair share, a GPU share each, per-job limits, GPU-hour budgets as a hard stop | the main run cannot starve; no team grabs everything |
