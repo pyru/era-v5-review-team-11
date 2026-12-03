@@ -3,22 +3,22 @@
  "files": [
   {
    "file": "docker/README.md",
-   "lines": 21,
-   "sha256": "593e90b0fc010655ec10d595249ac7562399aa6b42eebbe534d09bba18ad881b",
+   "lines": 22,
+   "sha256": "6ffd88a90bdce7d218d3a6afb9e3b4518a4526025cf40ab894f71ba4ef51958d",
    "rewritten": true,
    "kind": "module"
   },
   {
    "file": "docker/requirements-pinned.txt",
-   "lines": 50,
-   "sha256": "f7de67df2c95ec5d8a2bf21a25eb15490c10f6dc38ce9d41dddedd6db2261fdf",
+   "lines": 53,
+   "sha256": "5c2d72deebdd9f2662a5e5b06692827fe30f41dea9fd16a7b3792867a4d0a97b",
    "rewritten": false,
    "kind": "module"
   },
   {
    "file": "v5/ckpt/TEAM7_README.md",
-   "lines": 139,
-   "sha256": "2cb9df694ee8b29934ff83b70bd6c89c2be998a8f8f0819927adea032f74e767",
+   "lines": 143,
+   "sha256": "ace81d61fa6f1d4637c0269c096309e4e7b7a5e57fc7e4b5c7f021ca75bad483",
    "rewritten": true,
    "kind": "module"
   },
@@ -31,8 +31,8 @@
   },
   {
    "file": "README.md",
-   "lines": 39,
-   "sha256": "cc94757ec9d6a713cfd7d90368eec1688986c54adada80c0a7bbd766806649d9",
+   "lines": 54,
+   "sha256": "fa09f826d3b652ff5c8125a753b8a2f3a2d393104ce656e834827b947b6538f0",
    "rewritten": false,
    "kind": "readme"
   }

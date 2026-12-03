@@ -1,3 +1,6 @@
+# Python 3.12 or newer on Linux x86_64 (numpy 2.5.5 and networkx 3.7 refuse 3.11).
+# PyPI has no +cu130 version of torch.
+--extra-index-url https://download.pytorch.org/whl/cu130
 annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.16.0
