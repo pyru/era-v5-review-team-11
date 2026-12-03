@@ -1,0 +1,41 @@
+{
+ "team": "team11-release",
+ "files": [
+  {
+   "file": "docker/README.md",
+   "lines": 21,
+   "sha256": "593e90b0fc010655ec10d595249ac7562399aa6b42eebbe534d09bba18ad881b",
+   "rewritten": true,
+   "kind": "module"
+  },
+  {
+   "file": "docker/requirements-pinned.txt",
+   "lines": 50,
+   "sha256": "f7de67df2c95ec5d8a2bf21a25eb15490c10f6dc38ce9d41dddedd6db2261fdf",
+   "rewritten": false,
+   "kind": "module"
+  },
+  {
+   "file": "v5/ckpt/TEAM7_README.md",
+   "lines": 139,
+   "sha256": "2cb9df694ee8b29934ff83b70bd6c89c2be998a8f8f0819927adea032f74e767",
+   "rewritten": true,
+   "kind": "module"
+  },
+  {
+   "file": "v5/__init__.py",
+   "lines": 1,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "rewritten": false,
+   "kind": "helper"
+  },
+  {
+   "file": "README.md",
+   "lines": 39,
+   "sha256": "cc94757ec9d6a713cfd7d90368eec1688986c54adada80c0a7bbd766806649d9",
+   "rewritten": false,
+   "kind": "readme"
+  }
+ ],
+ "missing": []
+}
